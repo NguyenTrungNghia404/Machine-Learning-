@@ -1,0 +1,10 @@
+tensorflow
+numpy
+pandas
+seaborn
+matplotlib
+scikit-learn
+librosa
+xgboost
+tqdm
+streamlit
